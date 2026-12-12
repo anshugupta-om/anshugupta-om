@@ -43,7 +43,7 @@
 
 <img src="https://img.shields.io/badge/05-GITHUB-b45309?labelColor=18181b&amp;style=flat-square" alt="05 GitHub" height="20">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshugupta-om&amp;theme=default" alt="GitHub profile summary card for anshugupta-om" width="100%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshugupta-om&amp;theme=github_dark" alt="GitHub profile summary card for anshugupta-om" width="100%">
 
 <img src="https://img.shields.io/badge/-b45309?style=flat-square" width="100%" height="3" alt="" />
 
