@@ -1,8 +1,4 @@
-<h1>Anshu Gupta</h1>
-
-Final-year B.Tech CSE (AI & ML) in Gorakhpur, India. I build LLM applications end to end: retrieval, API, interface.
-
-<img src="https://img.shields.io/badge/-b45309?style=flat-square" width="100%" height="3" alt="" />
+<img src="assets/banner.svg" width="100%" alt="Anshu Gupta: AI/ML, LLM applications, Gorakhpur, India" />
 
 | | |
 | :--- | :--- |
