@@ -1,48 +1,48 @@
-<div align="center">
+# Anshu Gupta
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=180&section=header&text=Anshu%20Gupta&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20and%20ML)%20%C2%B7%20Python%20and%20RAG&descAlignY=58&descSize=16" width="100%" />
+Final-year B.Tech CSE (AI & ML). I build LLM applications end to end: retrieval, API, interface.
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Multi-agent+RAG+with+IBM+Granite;FastAPI+and+Streamlit+for+everything+I+ship;Crowd+prediction+for+Mumbai+locals;B.Tech+CSE+(AI+and+ML)+student" alt="Typing SVG" /></a>
+| | |
+| :--- | :--- |
+| **now** | Multi-agent RAG for sustainability advice, on IBM Granite |
+| **focus** | LLM apps, RAG pipelines, FastAPI services, Streamlit interfaces |
+| **base** | Gorakhpur, India. Open to AI/ML and Python internships |
+| **reach** | [anshugupta2307@gmail.com](mailto:anshugupta2307@gmail.com) · [linkedin.com/in/anshugupta23](https://linkedin.com/in/anshugupta23) |
 
-Final-year B.Tech CSE (AI & ML) student building LLM apps end to end: retrieval, API, interface.
+<img src="https://img.shields.io/badge/01-BUILDING_NOW-b45309?labelColor=18181b&amp;style=flat-square" alt="01 building now" height="20">
 
-<a href="https://linkedin.com/in/anshugupta23"><img src="https://img.shields.io/badge/LinkedIn-Anshu%20Gupta-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:anshugupta2307@gmail.com"><img src="https://img.shields.io/badge/Email-anshugupta2307@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+- **Eco Lifestyle Agent.** A multi-agent sustainability assistant: IBM Granite on watsonx.ai, ChromaDB retrieval, FastAPI service, Streamlit interface.
+- **PULSE.** Crowd and delay prediction for Mumbai locals, with live ETAs, safety alerts and a dashboard for transit teams.
 
-</div>
+<img src="https://img.shields.io/badge/02-SELECTED_WORK-b45309?labelColor=18181b&amp;style=flat-square" alt="02 selected work" height="20">
 
-## What I'm working on
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[PULSE](https://github.com/anshugupta-om/PULSE-Real-Time-transit)** | Live Mumbai locals navigator: crowd-density prediction, ETAs, station hazard alerts, safety mode, admin dashboard | Python · Streamlit · SQLite · Folium |
+| **[Eco Lifestyle Agent](https://github.com/anshugupta-om/Echo-lifestyle-Agent)** | Sustainability assistant answering from a curated knowledge base, with a carbon calculator and eco dashboard | IBM Granite · watsonx.ai · LangChain · ChromaDB · FastAPI |
+| **[Medical Sahayata](https://github.com/anshugupta-om/Medical-Sahayata)** | Multilingual healthcare assistant: RAG over medical reports, with auth, history and a dashboard | FastAPI · LangChain · FAISS · Streamlit |
+| **[AttendEase](https://github.com/anshugupta-om/AttendEase)** | Attendance tracker with reports and exports | React · Express · Firebase · TypeScript |
+| **SynthCV** | AI resume builder. Runner-up at Tech-Yuva 10.0 | Python · LLM APIs |
+| **[PDF-to-Audio](https://github.com/anshugupta-om/PDF-to-Audio)** | Offline script that reads a PDF aloud through the system TTS engine | Python · PyPDF2 · pyttsx3 |
+| **[ANLI / Hacknova](https://github.com/anshugupta-om/Hacknova)** | Learning platform with courses and a multi-level quiz system, built for Hacknova 1.0 | HTML · CSS · JavaScript |
 
-- **Eco Lifestyle Agent.** A multi-agent sustainability assistant: IBM Granite on watsonx.ai, ChromaDB retrieval, FastAPI and Streamlit.
-- **PULSE.** Crowd and delay prediction for Mumbai locals, with live ETAs, safety alerts and a transit-authority dashboard.
-- **SynthCV.** An AI resume builder, runner-up at Tech-Yuva 10.0.
+<img src="https://img.shields.io/badge/03-STACK-b45309?labelColor=18181b&amp;style=flat-square" alt="03 stack" height="20">
 
-## Featured work
+```text
+languages   Python · JavaScript · TypeScript · SQL · HTML/CSS
+llm / rag   IBM Granite (watsonx.ai) · LangChain · ChromaDB · FAISS · OpenAI · Cohere
+backend     FastAPI · Express · PostgreSQL · SQLite · Firebase
+frontend    Streamlit · React · Tailwind
+```
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [PULSE](https://github.com/anshugupta-om/PULSE-Real-Time-transit) | Live Mumbai locals navigator: crowd-density prediction, ETAs, station hazard alerts, safety mode, admin dashboard | Python · Streamlit · SQLite · Folium |
-| [Eco Lifestyle Agent](https://github.com/anshugupta-om/Echo-lifestyle-Agent) | Sustainability assistant answering from a curated knowledge base, with a carbon calculator and eco dashboard | IBM Granite · watsonx.ai · LangChain · ChromaDB · FastAPI |
-| [AttendEase](https://github.com/anshugupta-om/AttendEase) | Attendance tracker with a React front end, an Express server and Firebase | TypeScript · React · Express · Firebase |
+<img src="https://img.shields.io/badge/04-BACKGROUND-b45309?labelColor=18181b&amp;style=flat-square" alt="04 background" height="20">
 
-## Experience
+- **B.Tech CSE (AI & ML)**, Buddha Institute of Technology, Gorakhpur, 2023-2027. IEEE Student Branch member, 2025.
+- **Generative AI Trainee**, EI Systems (Robokwik), Jun-Jul 2026. Six-week generative AI programme.
+- **Runner-up, Tech-Yuva 10.0**, for SynthCV.
 
-**Generative AI Trainee** — EI Systems (Robokwik) (Jun – Jul 2026) — six-week generative AI training programme.
+<img src="https://img.shields.io/badge/05-GITHUB-b45309?labelColor=18181b&amp;style=flat-square" alt="05 github" height="20">
 
-**B.Tech CSE (AI & ML)** — Buddha Institute of Technology, Gorakhpur (2023 – 2027) — IEEE Student Branch member (2025).
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshugupta-om&amp;theme=great_gatsby" width="100%" alt="GitHub activity summary" />
 
-## Toolbox
-
-<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=white" />
-
-## GitHub
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshugupta-om&theme=tokyonight" width="100%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anshugupta-om&theme=tokyonight" />
-
-<div align="center">
-
-Gorakhpur, India · open to AI/ML and Python internships
-
-</div>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anshugupta-om&amp;theme=great_gatsby" alt="Top languages by commit" />
