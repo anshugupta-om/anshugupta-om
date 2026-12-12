@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=2A1032&amp;background=F7A072&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=46&amp;lines=Building+multi-agent+RAG+assistants+on+IBM+Granite%3BShipping+FastAPI+services+with+Streamlit+front+ends%3BPredicting+crowd+and+delays+on+Mumbai+locals%3BRunner-up+at+Tech-Yuva+10.0+with+SynthCV" alt="Building multi-agent RAG assistants on IBM Granite; Shipping FastAPI services with Streamlit front ends; Predicting crowd and delays on Mumbai locals; Runner-up at Tech-Yuva 10.0 with SynthCV" width="700">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=17&amp;pause=1400&amp;color=2A1032&amp;background=F7A072&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=38&amp;lines=Building+multi-agent+RAG+assistants+on+IBM+Granite%3BShipping+FastAPI+services+with+Streamlit+front+ends%3BPredicting+crowd+and+delays+on+Mumbai+locals%3BRunner-up+at+Tech-Yuva+10.0+with+SynthCV" alt="Building multi-agent RAG assistants on IBM Granite; Shipping FastAPI services with Streamlit front ends; Predicting crowd and delays on Mumbai locals; Runner-up at Tech-Yuva 10.0 with SynthCV" width="560">
 </p>
 
 <p align="center">
@@ -61,7 +61,8 @@ I build LLM applications end to end: retrieval that pulls the right context, Fas
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
     </td>
     <td width="50%" valign="top">
-      <sub>DSA practice, experiments and half-finished ideas live on <a href="https://github.com/anshugupta-om?tab=repositories">GitHub</a>.</sub>
+      <a href="https://github.com/anshugupta-om?tab=repositories"><b>Everything else</b></a><br>
+      <sub>DSA practice, small apps and half-finished ideas live on GitHub.</sub>
     </td>
   </tr>
 </table>
@@ -82,21 +83,17 @@ I build LLM applications end to end: retrieval that pulls the right context, Fas
 
 ## Background
 
-| | |
-| :--- | :--- |
-| **2023 – 2027** | **B.Tech CSE (AI & ML)**, Buddha Institute of Technology, Gorakhpur |
-| **2025** | IEEE Student Branch member |
-| **Jun – Jul 2026** | **Generative AI Trainee**, EI Systems (Robokwik) |
-| **2026** | Runner-up at Tech-Yuva 10.0 with SynthCV |
+- **2023 – 2027** · **B.Tech CSE (AI & ML)**, Buddha Institute of Technology, Gorakhpur
+- **2025** · IEEE Student Branch member
+- **Jun – Jul 2026** · **Generative AI Trainee**, EI Systems (Robokwik)
+- **2026** · Runner-up at Tech-Yuva 10.0 with SynthCV
 
 ## On GitHub
 
-<table>
-  <tr>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=anshugupta-om&amp;show_icons=true&amp;hide=stars,issues,contribs&amp;hide_border=true&amp;bg_color=2A1032&amp;title_color=F7A072&amp;text_color=FFF4E8&amp;icon_color=F7A072&amp;card_width=430" alt="Anshu's GitHub stats: commits and pull requests" width="100%"></td>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshugupta-om&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=2A1032&amp;title_color=F7A072&amp;text_color=FFF4E8&amp;card_width=400" alt="Most used languages" width="100%"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anshugupta-om&amp;show_icons=true&amp;hide=stars,issues,contribs&amp;hide_border=true&amp;bg_color=2A1032&amp;title_color=F7A072&amp;text_color=FFF4E8&amp;icon_color=F7A072&amp;card_width=400" alt="Anshu's GitHub stats: commits and pull requests" width="400">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshugupta-om&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=2A1032&amp;title_color=F7A072&amp;text_color=FFF4E8&amp;card_width=400" alt="Most used languages" width="400">
+</p>
 
 ---
 
