@@ -1,4 +1,7 @@
-<img src="assets/banner.svg" width="100%" alt="Anshu Gupta: AI/ML, LLM applications, Gorakhpur, India" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg" />
+  <img src="assets/banner.svg" width="100%" alt="Anshu Gupta: AI/ML, LLM applications, Gorakhpur, India" />
+</picture>
 
 | | |
 | :--- | :--- |
