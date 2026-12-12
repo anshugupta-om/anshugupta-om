@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" role="img" aria-labelledby="title desc">
+    <title id="title">Anshu Gupta</title>
+    <desc id="desc">Graphite banner with the name Anshu Gupta and the line AI/ML, LLM applications, Gorakhpur, India.</desc>
+
+    <rect width="1280" height="220" fill="#18181B"/>
+
+    <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+          <path d="M80 0V220 M160 0V220 M240 0V220 M320 0V220 M400 0V220 M480 0V220 M560 0V220 M640 0V220 M720 0V220 M800 0V220 M880 0V220 M960 0V220 M1040 0V220 M1120 0V220 M1200 0V220"/>
+          <path d="M0 44H1280 M0 88H1280 M0 132H1280 M0 176H1280"/>
+    </g>
+
+    <rect x="40" y="44" width="3" height="132" fill="#B45309"/>
+
+    <text x="72" y="122" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#F5F1EA">Anshu Gupta</text>
+
+    <text x="74" y="166" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="30" letter-spacing="1.5" fill="#B8B2A8"><tspan fill="#B45309">//</tspan> AI/ML &#183; LLM applications &#183; Gorakhpur, India</text>
+
+    <g text-anchor="end">
+          <text x="1240" y="60" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.35">ANSHUGUPTA-OM</text>
+    </g>
+    <rect x="1150" y="72" width="90" height="2" fill="#B45309" fill-opacity="0.6"/>
+
+    <rect x="0" y="216" width="1280" height="4" fill="#B45309"/>
+</svg>
