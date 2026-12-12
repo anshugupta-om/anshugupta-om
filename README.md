@@ -21,8 +21,8 @@ Final-year B.Tech CSE (AI & ML). I build LLM applications end to end: retrieval,
 | **[PULSE](https://github.com/anshugupta-om/PULSE-Real-Time-transit)** | Live Mumbai locals navigator: crowd-density prediction, ETAs, station hazard alerts, safety mode, admin dashboard | Python · Streamlit · SQLite · Folium |
 | **[Eco Lifestyle Agent](https://github.com/anshugupta-om/Echo-lifestyle-Agent)** | Sustainability assistant answering from a curated knowledge base, with a carbon calculator and eco dashboard | IBM Granite · watsonx.ai · LangChain · ChromaDB · FastAPI |
 | **[Medical Sahayata](https://github.com/anshugupta-om/Medical-Sahayata)** | Multilingual healthcare assistant: RAG over medical reports, with auth, history and a dashboard | FastAPI · LangChain · FAISS · Streamlit |
-| **[AttendEase](https://github.com/anshugupta-om/AttendEase)** | Attendance tracker with reports and exports | React · Express · Firebase · TypeScript |
-| **SynthCV** | AI resume builder. Runner-up at Tech-Yuva 10.0 | Python · LLM APIs |
+| **[AttendEase](https://github.com/anshugupta-om/AttendEase)** | Attendance tracker | React · Express · Firebase · TypeScript |
+| **SynthCV** | AI resume builder. Runner-up at Tech-Yuva 10.0 | — |
 | **[PDF-to-Audio](https://github.com/anshugupta-om/PDF-to-Audio)** | Offline script that reads a PDF aloud through the system TTS engine | Python · PyPDF2 · pyttsx3 |
 | **[ANLI / Hacknova](https://github.com/anshugupta-om/Hacknova)** | Learning platform with courses and a multi-level quiz system, built for Hacknova 1.0 | HTML · CSS · JavaScript |
 
