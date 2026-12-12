@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="mt md">
+    <title id="mt">Anshu Gupta</title>
+    <desc id="md">Graphite banner with the name Anshu Gupta and the line AI/ML, LLM apps, Gorakhpur, India.</desc>
+    <rect width="640" height="220" fill="#18181B"/>
+    <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1">
+          <path d="M64 0V220 M128 0V220 M192 0V220 M256 0V220 M320 0V220 M384 0V220 M448 0V220 M512 0V220 M576 0V220"/>
+          <path d="M0 44H640 M0 88H640 M0 132H640 M0 176H640"/>
+    </g>
+    <rect x="24" y="48" width="3" height="124" fill="#B45309"/>
+    <text x="44" y="120" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1" fill="#F5F1EA">Anshu Gupta</text>
+    <text x="46" y="162" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="22" letter-spacing="1" fill="#B8B2A8"><tspan fill="#B45309">//</tspan> AI/ML &#183; LLM apps &#183; Gorakhpur, India</text>
+    <rect x="0" y="216" width="640" height="4" fill="#B45309"/>
+</svg>
