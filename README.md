@@ -21,48 +21,48 @@ I build LLM applications end to end: retrieval that pulls the right context, Fas
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/PULSE-Real-Time-transit"><b>PULSE</b></a><br>
-      <sub>Crowd and delay prediction for Mumbai locals: minute-level ETAs, station hazard alerts and a dashboard for transit teams.</sub><br><br>
+      <sub>Crowd and delay prediction for Mumbai locals, with live ETAs.</sub><br><br>
       <code>Python</code> <code>Streamlit</code> <code>SQLite</code> <code>Folium</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/Echo-lifestyle-Agent"><b>Eco Lifestyle Agent</b></a><br>
-      <sub>Multi-agent RAG over a curated sustainability corpus, with a carbon calculator that does the maths.</sub><br><br>
-      <code>IBM Granite</code> <code>watsonx.ai</code> <code>LangChain</code> <code>ChromaDB</code> <code>FastAPI</code>
+      <sub>Multi-agent RAG for everyday sustainability questions.</sub><br><br>
+      <code>IBM Granite</code> <code>watsonx.ai</code> <code>LangChain</code> <code>ChromaDB</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/Medical-Sahayata"><b>Medical Sahayata</b></a><br>
-      <sub>Multilingual assistant on top of medical reports: plain-language summaries, chat history and a dashboard.</sub><br><br>
+      <sub>Plain-language assistant over medical reports.</sub><br><br>
       <code>FastAPI</code> <code>LangChain</code> <code>FAISS</code> <code>Streamlit</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/AttendEase"><b>AttendEase</b></a><br>
-      <sub>Class attendance tracked in one place instead of a paper register.</sub><br><br>
+      <sub>Class attendance in one place, not a paper register.</sub><br><br>
       <code>React</code> <code>Express</code> <code>Firebase</code> <code>TypeScript</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <b>SynthCV</b><br>
-      <sub>AI resume builder that took runner-up at Tech-Yuva 10.0.</sub><br><br>
+      <sub>AI resume builder, runner-up at Tech-Yuva 10.0.</sub><br><br>
       <code>Runner-up</code> <code>Tech-Yuva 10.0</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/PDF-to-Audio"><b>PDF-to-Audio</b></a><br>
-      <sub>Reads a PDF aloud offline: no API keys, no network, no waiting.</sub><br><br>
+      <sub>Reads a PDF aloud offline: no keys, no network.</sub><br><br>
       <code>Python</code> <code>PyPDF2</code> <code>pyttsx3</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om/Hacknova"><b>ANLI / Hacknova</b></a><br>
-      <sub>A learning platform with courses and a quiz ladder, built for Hacknova 1.0 in plain JavaScript.</sub><br><br>
+      <sub>Learning platform with courses and a quiz ladder.</sub><br><br>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/anshugupta-om?tab=repositories"><b>Everything else</b></a><br>
-      <sub>DSA practice, small apps and half-finished ideas live on GitHub.</sub>
+      <sub>DSA practice and small experiments on GitHub.</sub>
     </td>
   </tr>
 </table>
