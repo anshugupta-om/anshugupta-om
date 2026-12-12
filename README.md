@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=180&section=header&text=Anshu%20Gupta&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20%26%20ML)%20%C2%B7%20Python%20%26%20RAG&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=180&section=header&text=Anshu%20Gupta&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20(AI%20and%20ML)%20%C2%B7%20Python%20and%20RAG&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Multi-agent+RAG+with+IBM+Granite;FastAPI+and+Streamlit+for+everything+I+ship;Crowd+prediction+for+Mumbai+locals;B.Tech+CSE+(AI+and+ML)+student" alt="Typing SVG" /></a>
 
